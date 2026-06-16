@@ -1,0 +1,19 @@
+Subject: Urgent: Your Microsoft 365 Account Will Be Suspended
+
+From: Microsoft Support <support@microsoft-security-login.com>
+
+To: employee@example.com
+
+Date: 15th June, 2026
+
+
+Dear user,
+
+Your Microsoft 365 account will be suspended today due to unusual login activity. Please verify your account immediately using the link below:
+
+https://microsoft-security-login.com/verify
+
+Failure to verify your account within 24 hours will result in account suspension.
+
+Regards,
+Microsoft Security Team
